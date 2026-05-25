@@ -1,8 +1,4 @@
-export interface CartItem {
-  productId: string;
-  quantity: number;
-  unitPrice: number;
-}
+import { CartItem } from './cart.model';
 
 export interface Order {
   id: string;
